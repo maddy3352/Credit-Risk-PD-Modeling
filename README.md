@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Credit Risk PD Modeling
 
 ## Business Problem
@@ -80,3 +81,6 @@ An accurate PD model allows lenders to make informed decisions about loan approv
    ```
 
 This repository is intended for educational purposes only and should not be used to make actual credit decisions.
+=======
+# Credit-Risk-PD-Modeling
+>>>>>>> 2dacfc153fdfe2f77a1dbb2e8c74663ec29025f1
